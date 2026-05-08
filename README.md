@@ -3,8 +3,8 @@
 ###
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/FernandaFelice/FernandaFelice/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/FernandaFelice/FernandaFelice/languages-output/languages.svg" height="150" alt="languages graph"  />
+  ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=FernandaFelice&show_icons=true&theme=radical)
+  ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=FernandaFelice&layout=compact&theme=radical)
 </div>
 
 ###
